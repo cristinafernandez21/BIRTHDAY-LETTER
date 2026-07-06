@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Letter for Yohandri</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="intro" id="intro">
+    <p>One letter has been waiting patiently for you...</p>
+    <h1>Happy Birthday, Yohandri</h1>
+    <button onclick="showEnvelope()">Receive your letter 💌</button>
+  </div>
+
+  <div class="scene hidden" id="scene">
+    <p class="instruction">Click the seal to open your letter</p>
+
+    <div class="envelope" onclick="openLetter()">
+      <div class="flap"></div>
+      <div class="body"></div>
+      <div class="seal">❤</div>
+    </div>
+
+    <div class="letter" id="letter">
+      <h1>Happy Birthday, My Love</h1>
+
+      <p>Twenty-seven years ago, God brought an incredible man into this world.</p>
+      <p>Years later, He brought that man into my life, and every day since has been brighter because of you.</p>
+      <p>We’ve shared so many meals, discovered so many beautiful places, and created countless memories around a table together.</p>
+      <p>So tonight, I’d like to add one more special place to our collection.</p>
+      <p>A place chosen especially for you.</p>
+      <p>For tonight, I only have one request...</p>
+      <p><strong>Leave all your worries behind. Let me take care of everything. Simply enjoy the evening, the food, and every moment we share together.</strong></p>
+
+      <hr />
+
+      <h2>Your Reservation</h2>
+      <p>📅 Tuesday, July 7, 2026</p>
+      <p>🕖 7:00 PM</p>
+      <p>👔 Dress Code: Elegant</p>
+      <p>📍 The destination will remain a surprise until we arrive.</p>
+
+      <hr />
+
+      <p>I can’t wait to celebrate you and make another beautiful memory together.</p>
+      <h2>With all my love,</h2>
+      <h2>Your Baby Girl ❤️</h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
